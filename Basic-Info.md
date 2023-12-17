@@ -20,22 +20,7 @@ Welcome to the CareerConsulting wiki!
 * Как выучить английский быстро и с удовольствием 25 000 читателей: https://habr.com/ru/articles/581056/
 About
 No description, website, or topics provided.
-Resources
-[ Readme](https://github.com/AnnaPerova88/CareerConsulting#readme-ov-file)
-[ Activity](https://github.com/AnnaPerova88/CareerConsulting/activity)
-Stars
-[ 0 stars](https://github.com/AnnaPerova88/CareerConsulting/stargazers)
-Watchers
-[ 1 watching](https://github.com/AnnaPerova88/CareerConsulting/watchers)
-Forks
-[ 0 forks](https://github.com/AnnaPerova88/CareerConsulting/forks)
-[Releases](https://github.com/AnnaPerova88/CareerConsulting/releases)
-No releases published
-[Create a new release](https://github.com/AnnaPerova88/CareerConsulting/releases/new)
-[Packages](https://github.com/users/AnnaPerova88/packages?repo_name=CareerConsulting)
-No packages published
-[Publish your first package](https://github.com/AnnaPerova88/CareerConsulting/packages)
-Footer
+
 © 2023 GitHub, Inc.
 Footer navigation
 [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
